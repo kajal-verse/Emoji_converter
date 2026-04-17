@@ -1,13 +1,10 @@
 # Emoji_converter
-A simple Python CLI tool that converts words into emojis.
+Emoji converter using Python (Flask + CLI).
 
 # Features
 - Convert text into emojis
-- Simple and fast
-- Beginner-friendly
-- CLI-based tool
+- Supports CLI and Web version
+- Beginner-friendly Python project
 
-# Run locally
-python app.py
-# open this link 
-http://127.0.0.1:5000 
+# Web Version (Flask)
+Run the app locally: python app.py
